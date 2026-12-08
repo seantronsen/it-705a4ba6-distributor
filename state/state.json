@@ -25,5 +25,15 @@
     "repo_key": "077C99AD1EFB61DCD2D655BB54E337E238FBDBD1",
     "run": "https://github.com/seantronsen/it-705a4ba6-distributor/actions/runs/47972162413",
     "status": "published"
+  },
+  "seantronsen/it-705a4ba6-testbed-tools@v1.0.0-retag": {
+    "at": "2026-12-08T02:39:46Z",
+    "packages": [],
+    "reasons": [
+      "it-705a4ba6-testbed-tools-1.0.0-1.noarch.rpm: it-705a4ba6-testbed-tools 1.0.0 noarch was already admitted; ship a new patch version",
+      "it-705a4ba6-testbed-tools_1.0.0-1_all.deb: it-705a4ba6-testbed-tools 1.0.0 all was already admitted; ship a new patch version"
+    ],
+    "run": "https://github.com/seantronsen/it-705a4ba6-distributor/actions/runs/47972563245",
+    "status": "rejected"
   }
 }
