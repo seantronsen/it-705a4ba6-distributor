@@ -1,1 +1,29 @@
-{}
+{
+  "seantronsen/it-705a4ba6-testbed-tools@v1.0.0": {
+    "at": "2026-12-08T02:36:51Z",
+    "packages": [
+      {
+        "arch": "noarch",
+        "filename": "it-705a4ba6-testbed-tools-1.0.0-1.noarch.rpm",
+        "format": "rpm",
+        "name": "it-705a4ba6-testbed-tools",
+        "sha256": "b7180329de3c15be0572be92b661f26e8dd358e1534eb06bc08b0c663a1486b0",
+        "signed_with": "727294331E353E37D59DF0B9B411FB4327A3BA42",
+        "status": "published",
+        "version": "1.0.0"
+      },
+      {
+        "arch": "all",
+        "filename": "it-705a4ba6-testbed-tools_1.0.0-1_all.deb",
+        "format": "deb",
+        "name": "it-705a4ba6-testbed-tools",
+        "sha256": "8c11f25d89e5d54d033202e1466ff785ec1c580bc5af826fe716fe9bf72e2630",
+        "status": "published",
+        "version": "1.0.0"
+      }
+    ],
+    "repo_key": "077C99AD1EFB61DCD2D655BB54E337E238FBDBD1",
+    "run": "https://github.com/seantronsen/it-705a4ba6-distributor/actions/runs/47972162413",
+    "status": "published"
+  }
+}
